@@ -101,6 +101,7 @@ Source and method: [`spot/src`](spot/src). The atlas PDF is read locally and nev
 - **`tutor.html`** (also `dist/notes.html`): the same cards with every answer and blank revealed, Thai bullets, a SAY line on each concept card and core question, the 6-video plan on the start card, an "Understand it: the 80%" summary on each section card, and Thai tutor notes beyond the slides.
 - **`ns1-anatomy-physiology-physics-ac-based-learning.pdf`**: A4 AC-based learning PDF (245 pages). Each concept on one page with its blanks empty and numbered and **all lecture screenshots shown open** (including slides that show answers, so students can read the slide to fill the blanks), then the quiz on that concept (no answers). At the back: the answer key with Thai explanations, the answers to every numbered blank, and each concept's Thai key points and explanation.
 - **`ns1-anatomy-physiology-physics-tutor.pdf`**: A4 tutor PDF (305 pages). Includes the 6-video recording plan on the cover, section opening SAY / exam traps / 80% summaries, every concept with all blanks revealed, Thai key points, SAY lines, all lecture screenshots open, and Thai tutor notes beyond the slide, followed by quizzes with every answer, Thai explanation, recall note, and core SAY line revealed inline.
+- **Reset progress** (student deck bar): revealed blanks, answers and your place are kept in the browser; this button clears them all.
 
 ## Building
 
